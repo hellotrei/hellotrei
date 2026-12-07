@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0284c7&height=210&section=header&text=Treido%20Ristivan&fontSize=54&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Quietly%20building%20AI%20models%2C%20memory%20systems%20%26%20autonomous%20agents&descAlignY=62&descSize=18" alt="Treido Ristivan Banner" width="100%" />
-</p>
-
 <h1 align="center">
   <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" />
   Hola 🙏🏻, I'm Treido Ristivan!
@@ -9,7 +5,7 @@
 </h1>
 
 <h3 align="center">
-  Just a curious AI systems engineer tinkering with model training, data & memory engines, and agentic infrastructure — trying to keep things fast, grounded, and low-noise.
+  Just a curious AI systems engineer tinkering with model training, data & memory engines, and agentic infrastructure.
 </h3>
 
 <img align="right" alt="Coding" width="340" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
@@ -29,10 +25,7 @@
 ### 📫 Connect with me
 
 <p align="left">
-  <a href="https://hellotrei.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Website-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
   <a href="mailto:hellotrei@engineer.com"><img src="https://img.shields.io/badge/Email-hellotrei@engineer.com-0284c7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.hackerrank.com/treidoar" target="_blank"><img src="https://img.shields.io/badge/HackerRank-Top%205%20ID-00EA64?style=for-the-badge&logo=hackerrank&logoColor=0f172a" alt="HackerRank" /></a>
-  <a href="https://github.com/hellotrei" target="_blank"><img src="https://img.shields.io/badge/GitHub-hellotrei-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
@@ -42,7 +35,6 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/SQL_(Data_%26_Memory)-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL Data and Memory" />
 </p>
 
 ---
